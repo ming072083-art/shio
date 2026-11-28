@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" rx="42" fill="#cfe2ef"/>
+  <rect x="26" y="26" width="848" height="1148" rx="34" fill="none" stroke="#436f91" stroke-width="8"/>
+  <rect x="78" y="78" width="744" height="1044" rx="28" fill="#dcebf4"/>
+  <text x="450" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="700" fill="#436f91">card-back.svg</text>
+  <text x="450" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#436f91">CARD BACK / REPLACE SAME NAME</text>
+</svg>
